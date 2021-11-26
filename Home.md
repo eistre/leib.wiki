@@ -2,7 +2,7 @@
 
 ## Tiim_kosmos
 
-Liikmed:
+### Liikmed:
 1. Taavi Eistre
 2. Kaarel Koido
 3. Rasmus Moorits Veski

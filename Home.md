@@ -8,15 +8,15 @@
 3. Rasmus Moorits Veski
 
 
-Lehe eesmärk: Tutvustada lühidalt meie kolme lemmikplaneete
-Ülesehitus:
+### Lehe eesmärk: Tutvustada lühidalt meie kolme lemmikplaneete
+### Ülesehitus:
 * Üks pealeht, mis viib kolmele vahelehele: iga planeedi kohta üks vaheleht.
 * Vahelehed on ühendatud läbi ülemise navigeerimisriba.
 * Vahelehtedel on üldist infot ja lõbusaid fakte. Lisaks ka video ja GIF.
 
 
 ***
-Protsess
+## Protsess
 ***
 
 * Alustasime projektiga 4.11.2021, kui Taavi githubi loodi repo nimega leib.

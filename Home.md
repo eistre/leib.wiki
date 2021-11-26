@@ -30,3 +30,6 @@
 * Rasmus lisas pealehele hover-efekti.
 * Toimus suur üleminek piksli- ja protsentsuurustelt vektoritele, et lehed töötaksid erinevate resolutsioonidega.
 * Lasime failid validaatoritest läbi ja eemaldasime vead.
+
+Piltide, GIFide ja videote allikad asuvad koodis vastavatel kohtadel.
+Kasutatud JS teeki allikas asub README failis.

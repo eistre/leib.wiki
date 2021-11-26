@@ -1,5 +1,5 @@
-Leib wiki
-* Tiim_kosmos
+# Leib wiki
+* ## Tiim_kosmos
 
 Liikmed:
 1. Taavi Eistre

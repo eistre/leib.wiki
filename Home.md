@@ -28,7 +28,7 @@
 * Kõik täitsid oma vahelehed infoga, videotega ja GIFidega.
 * Taavi lisas lehtedele ikoonid.
 * Rasmus lisas pealehele hover-efekti.
-* Toimus suur üleminek piksli- ja protsentsuurustelt vektoritele, et lehed töötaksid erinevate resolutsioonidega.
+* Toimus suur üleminek piksli- ja protsentsuurustelt viewportühikutele, et lehed töötaksid erinevate resolutsioonidega.
 * Lasime failid validaatoritest läbi ja eemaldasime vead.
 * 60% ajast kulus troubleshootimisele, koodi mõistmisele ja githubiga mässamisele (2h pull requestile :( )
 
